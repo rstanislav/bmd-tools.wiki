@@ -1,0 +1,1 @@
+./bmd-streamer | gst-launch-0.10 -v fdsrc ! 'video/mpegts, systemstream=(boolean)true, packetsize=(int)188' ! queue ! filesink location=/media/dados/bmdtools.ts
